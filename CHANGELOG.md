@@ -4,6 +4,33 @@ Semantic versioning. Each release lists changes for projects bootstrapped from a
 
 ## [Unreleased]
 
+## [4.0.1] — ai-system v4 upgrade
+
+Upgrades the bundled `ai-system` kit from 3.0.0 to 4.0.1, merged via `pull-template-update.md` (diff-based — no project-owned data overwritten).
+
+**Obedience hardening**
+- All `commands/*.md` — atomic numbered steps, explicit `Done when:` lines, `chain:` ledger logging in `checkpoints/session-log.md`, and `## Before You Stop` checklists.
+- `checkpoints/in-progress.md` gains `## Preflight Receipt`; `checkpoints/session-log.md` gains the `**Chain Ledger:**` format.
+- `protocols/small-model-profile.md` (new) — compact profile for small/fast models; `protocols/verification-rules.md` mechanically checks receipts, chain order, and index staleness.
+- `evals/` (new) — bad/good transcript evals for all 17 commands.
+
+**Index-first navigation**
+- `index/state.md` (new, <30 lines) and `index/file-summaries.md` (new) join `repo-map.md`, now in one-line-per-directory format.
+
+**Self-repair**
+- `repair-seeds/` (new) — 12 cross-project failure-class seeds; `repair-system.md` links them by symptom; `fix-build.md` searches seeds before debugging.
+
+**Optional stack packs**
+- `skills/packs/` (new) — 11 optional packs (`python-data`, `angular`, `spring-boot`, `laravel`, `dotnet`, `docker-k8s`, `aws`, `github-actions`, `django`, `rag-llm`, `security-owasp`); `bootstrap-project.md` asks which to install and records `Stack Packs:` in `ai-context.md`.
+
+**Program Hub & tool adapters**
+- `commands/update-program.md` (new) — syncs project state to a cross-project Program Hub.
+- `integrations/adapters/` (new, 14 files) — pointer-only shims (`AGENTS.md`, `CLAUDE.md`, `copilot-instructions.md`, `cursor-rules.md`) plus setup docs for opencode, Antigravity, Cline, Kilo, Claude Code, GitHub Copilot, Cursor, and MCP.
+- `V3_TO_V4_MIGRATION.md` (new) — v3 → v4 upgrade guide; `ai-context.md` gains `Stack Packs`, `Program link`, and the `index/state.md` pointer.
+
+**Upgrade**
+Run `Execute command: pull-template-update.md`. Additive except for the rewritten commands and protocol docs; project-owned data (`planning/`, `memory/`, `checkpoints/` entries, `summaries/`, `testing/`, core knowledge docs) is preserved.
+
 ## [3.0.0] — v3 upgrade
 
 Breaks the pattern of "everything is a role or a command" by adding self-invoking, on-demand expertise units and a record of every external resource the system evaluates.
