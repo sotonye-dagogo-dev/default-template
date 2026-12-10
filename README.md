@@ -12,7 +12,7 @@ A vendor-neutral, model-agnostic framework for AI-assisted software development.
 
 ```
 ai-system/
-├── protocols/          # Entry, tiering, QA, escalation, verification, small-model profile
+├── protocols/          # Entry, tiering, QA, escalation, verification, UI gate, small-model profile
 ├── agents/             # Function-based roles (Planner, Architect, Implementer, etc.)
 ├── commands/           # Reusable command pipelines (execute-feature, dev-cycle, update-program, etc.)
 ├── skills/             # On-demand expertise units (SKILL.md + trigger) + optional stack packs (skills/packs/)
