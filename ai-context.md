@@ -4,7 +4,7 @@
 >
 > - last-updated-by: pull-template-update (v4.2 upgrade)
 > - last-verified-against-code: (set on first run)
-> - installed-ai-system-version: 4.2.0
+> - installed-ai-system-version: 4.2.1
 > - staleness-policy: re-verify before trusting if project structure has changed
 
 > **Overview:** Project overview - the very first file any AI agent should read. Provides a 30-second orientation to what this project is, what stack it uses, and where to find everything.

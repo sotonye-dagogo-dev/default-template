@@ -38,6 +38,28 @@
 
 ## Sessions
 
+## Session - 2026-12-25
+
+**Completed:**
+`pull-template-update.md` ran. Compared installed `4.2.0` against upstream `4.2.1` and merged the runner browser awareness update. No project-owned files or framework customizations were overwritten.
+
+**Files Modified:**
+- `ai-system/protocols/ui-quality-gate.md` - live mode accepts `detect_environment.browser.available`.
+- `ai-system/tools/registry.md` - added runner-started Playwright MCP row.
+- `VERSION`, `ai-context.md`, `CHANGELOG.md` - updated to 4.2.1.
+
+**Next Task:**
+Continue normal project work.
+
+**Assumptions Made:**
+The upstream changes are merge-clean and only affect the framework release metadata and browser awareness docs.
+
+**Chain Ledger:**
+- chain: pull-template-update.md -> None | ran
+
+**Notes / Blockers:**
+No mcp-server copy exists in default-template. The MCP implementation remains in Sotonye0808/ai-system-template.
+
 ---
 
 ## Session 1 - [DATE]
